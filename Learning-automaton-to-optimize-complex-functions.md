@@ -1,8 +1,8 @@
 This is a group project of dscheepens, jstangl and bbraunsfeld. The purpose of it is the creation of a working learning automaton. This project is part of the lecture ["Machine learning for molecules and materials"](https://ufind.univie.ac.at/de/course.html?lv=270078&semester=2019W) at the University of Vienna.
 
 ## **Content**
-1. [What is a learning automaton?](#1-what-is-a-learning-automaton) 
-2.  [Literature](#2-literature)
+* [1. What is a learning automaton?](#1-what-is-a-learning-automaton) 
+* [2. Literature](#2-literature)
 
 ## 1. **What is a learning automaton?**
 
