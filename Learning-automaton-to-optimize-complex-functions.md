@@ -6,10 +6,16 @@ This is a group project of dscheepens, jstangl and bbraunsfeld. The purpose of i
 
 ## 1. **What is a learning automaton?**
 
-In general a learning automaton (LA) is a machine learning algorithm. The current action of the LA is based on the experience it made prior in a defined environment. The actions are chosen according to a specific probability distribution which is updated based on the environment response the automaton obtains by performing a particular action.
+In general a learning automaton (LA) is a machine learning algorithm falling in the realm of reinforcement learning. A LA takes actions based on the experience it makes in interaction with its environment. In each step of the LA algorithm the most probable action is chosen according to a probability distribution over all possible actions. This probability distribution is updated based on the reward the algorithm receives from the environment for the action it has taken. 
 
-## 2. **Literature**
-[1]
+## 2. **What problem do we solve in our project?**
+With our project we demonstrate that a LA algorithm is able to find the global maximum of a continuous univariate function. This endeavour was motivated by our initial idea to optimize force field parameters for Molecular Dynamics.  Our work is mainly based on the algorithm proposed by Xianyi Zeng and Zeyi Liu in their paper "A learning automata based algorithm for optimization of continuous complex functions" published in Information Sciences 174 (2005) 165–175 [1]. The authors go beyond the univariate function and demonstrate the viability and superiority of their devised LA algorithm also for the multidimensional case. This may be promising for addressing our original problem: How to find the optimal input parameters for force fields in Molecular Dynamics? After extensive research into literature about function optimization using reinforcement/machine learning we decided to focus in this project on understanding the Learning Automata optimization approach. 
+
+## 3. **
+
+## X. **Literature**
+[1] "A learning automata based algorithm for optimization of continuous complex functions";
+Xianyi Zeng and Zeyi Liu; Information Sciences 174 (2005) 165–175
 [2]
 [3]
 [4] 
