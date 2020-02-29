@@ -22,14 +22,14 @@ The algorithm proposed in pseudocode in [2] is implemented in Python3. An interf
 We were successful in implementing the Learning Automaton algorithm proposed in [2] and also deployed it successfully for several univariate real functions. We tried to keep our program as flexible and general as possible. Therefore the user is requested to declare the function to optimize, whether the minimum or the maximum should be found and also put in all the parameters necessary for the LA algorithm. With our work we hope to provide an easy-to-use program for finding global optima of univariate real functions and to demonstrate the usefulness of learning automate for this approach. Future work could deal with extending the existing algorithm to the optimization of multidimensional functions which are of even more interest to the computation chemistry community. 
 
 ## 5. **Setup and running**
-install by:
-$ git clone https://github.com/bbraunsfeld/Learning-automata.git
-$ cd Learning-automata/
-$ pip install .
+<p>install by:<br>
+$ git clone https://github.com/bbraunsfeld/Learning-automata.git <br>
+$ cd Learning-automata/ <br>
+$ pip install . <br>
 
-example run:
+example run:<br>
 
-$ opt_run.py single max custom --interval -30 30 /Example/path > something.log
+$ opt_run.py single max custom --interval -30 30 /Example/path > something.log</p>
 
 ## 6. **Literature**
 
