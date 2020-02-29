@@ -11,12 +11,11 @@ In general a learning automaton (LA) is a machine learning algorithm falling in 
 ## 2. **What problem do we solve in our project?**
 With our project we demonstrate that a LA algorithm is able to find the global maximum of a continuous univariate function. This endeavour was motivated by our initial idea to optimize force field parameters for Molecular Dynamics.  Our work is mainly based on the algorithm proposed by Xianyi Zeng and Zeyi Liu in their paper "A learning automata based algorithm for optimization of continuous complex functions" published in Information Sciences 174 (2005) 165–175 [2]. The authors go beyond the univariate function and demonstrate the viability and superiority of their devised LA algorithm also for the multidimensional case. This may be promising for addressing our original problem: How to find the optimal input parameters for force fields in Molecular Dynamics? After extensive research into literature about function optimization using reinforcement/machine learning we decided to focus in this project on understanding the Learning Automata optimization approach by rebuilding the algorithm described in the paper [2].
 
-## 3. **
+## 3. **How do we solve the problem?**
+The algorithm proposed in pseudocode in [2] is implemented in Python3. An interface is built to feed the algorithm a function for which the global maximum or minimum should be found along with the interval boundaries and the remaining parameters needed to perform the LA algorithm. 
 
 ## X. **Literature**
 
-[1] "Wikipedia: Learning Automaton; visited on Feb 28th, 2020;https://en.wikipedia.org/wiki/Learning_automaton \n
+[1] "Wikipedia: Learning Automaton; visited on Feb 28th, 2020;https://en.wikipedia.org/wiki/Learning_automaton\
 [2] "A learning automata based algorithm for optimization of continuous complex functions";
 Xianyi Zeng and Zeyi Liu; Information Sciences 174 (2005) 165–175
-[3]
-[4] 
