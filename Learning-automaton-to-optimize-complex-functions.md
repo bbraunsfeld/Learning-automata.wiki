@@ -16,6 +16,6 @@ The algorithm proposed in pseudocode in [2] is implemented in Python3. An interf
 
 ## X. **Literature**
 
-[1] "Wikipedia: Learning Automaton; visited on Feb 28th, 2020;https://en.wikipedia.org/wiki/Learning_automaton\
+[1] "Wikipedia: Learning Automaton; visited on Feb 28th, 2020;https://en.wikipedia.org/wiki/Learning_automaton <br/>
 [2] "A learning automata based algorithm for optimization of continuous complex functions";
 Xianyi Zeng and Zeyi Liu; Information Sciences 174 (2005) 165–175
