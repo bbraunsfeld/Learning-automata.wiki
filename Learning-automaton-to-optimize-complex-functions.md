@@ -15,7 +15,7 @@ With our project we demonstrate that a LA algorithm is able to find the global m
 
 ## X. **Literature**
 
-[1] "Wikipedia: Learning Automaton; visited on Feb 28th, 2020;https://en.wikipedia.org/wiki/Learning_automaton
+[1] "Wikipedia: Learning Automaton; visited on Feb 28th, 2020;https://en.wikipedia.org/wiki/Learning_automaton \n
 [2] "A learning automata based algorithm for optimization of continuous complex functions";
 Xianyi Zeng and Zeyi Liu; Information Sciences 174 (2005) 165–175
 [3]
