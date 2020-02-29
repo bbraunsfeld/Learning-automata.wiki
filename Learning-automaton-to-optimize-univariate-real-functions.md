@@ -2,7 +2,10 @@ This is a group project of dscheepens, jstangl and bbraunsfeld. The purpose of i
 
 ## **Content**
 * [1. What is a learning automaton?](#1-what-is-a-learning-automaton) 
-* [2. What problem do we solve in our project?](#2-literature)
+* [2. What problem do we solve in our project?](#2-what-problem-do-we-solve-in-our-project)
+* [3. How do we solve the problem?](#3-how-do-we-solve-the-problem)
+* [4. Results and Conclusion](#4-results-and-conclusion)
+* [5. Literature](#5-literature)
 
 ## 1. **What is a learning automaton?**
 
@@ -14,7 +17,9 @@ With our project we demonstrate that a LA algorithm is able to find the global m
 ## 3. **How do we solve the problem?**
 The algorithm proposed in pseudocode in [2] is implemented in Python3. An interface is built to feed the algorithm a function for which the global maximum or minimum should be found along with the interval boundaries and the remaining parameters needed to perform the LA algorithm. 
 
-## X. **Literature**
+## 4. **Results and Conclusion**
+
+## 5. **Literature**
 
 [1] "Wikipedia: Learning Automaton; visited on Feb 28th, 2020;https://en.wikipedia.org/wiki/Learning_automaton <br/>
 [2] "A learning automata based algorithm for optimization of continuous complex functions";
