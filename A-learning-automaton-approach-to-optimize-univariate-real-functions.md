@@ -33,11 +33,11 @@ $ pip install . </p>
 Mode: single or multiple (function depends on 1 or multiple parameters) [single, multi]<br>
 Optim boolean: searching minimum or maximum respectively [min, max]<br>
 Function: [custom] (right now only the function in opt.utils.utils_script.function.py possible)<br>
-Interval:   function on interval a to b [intervall a b]<br>
-Number of subintervals r: [--subint r] (default: 5)<br>
-Error band: [--error] (default: 0.05)<br>
-Threshold of action probabilities (0 < delta < 1/r): [--delta] (default: 0.01)<br>
-Speed of convergence (0 < lambda < 1): [--lamb] (default: 0.4)<br>
+Interval:   function on interval a to b [intervall a b; --i a b]<br>
+Number of subintervals r: [--subint r; --si r] (default: 5)<br>
+Error band: [--error; --e] (default: 0.05)<br>
+Threshold of action probabilities (0 < delta < 1/r): [--delta; --d] (default: 0.01)<br>
+Speed of convergence (0 < lambda < 1): [--lamb; --l] (default: 0.4)<br>
 Load data from Json file: [from_json]<br>
 Path: path to target directory</p>
 
@@ -47,7 +47,7 @@ $ opt_run.py mode optim custom --intervall a b <--subint --error --delta --lamb>
 
 <p>example run:<br>
 
-$ opt_run.py single max custom --interval -30 30 /Example/path > something.log</p>
+$ opt_run.py single max custom --interval -30 30 --r 10 /Example/path > something.log</p>
 
 ## 6. **Literature**
 
