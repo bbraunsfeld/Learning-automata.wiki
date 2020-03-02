@@ -23,11 +23,29 @@ We were successful in implementing the Learning Automaton algorithm proposed in 
 
 ## 5. **Setup and running**
 <p>install by:<br>
+
 $ git clone https://github.com/bbraunsfeld/Learning-automata.git <br>
 $ cd Learning-automata/ <br>
-$ pip install . <br>
+$ pip install . </p>
 
-example run:<br>
+<p>Parameter, Flags and what they do:<br>
+
+Mode: single or multiple (function depends on 1 or multiple parameters) [single, multi]<br>
+Optim boolean: searching minimum or maximum respectively [min, max]<br>
+Function: [custom] (right now only the function in opt.utils.utils_script.function.py possible)<br>
+Interval:   function on interval a to b [intervall a b]<br>
+Number of subintervals r: [--subint r] (default: 5)<br>
+Error band: [--error] (default: 0.05)<br>
+Threshold of action probabilities (0 < delta < 1/r): [--delta] (default: 0.01)<br>
+Speed of convergence (0 < lambda < 1): [--lamb] (default: 0.4)<br>
+Load data from Json file: [from_json]<br>
+Path: path to target directory</p>
+
+<p> General example: <br>
+
+$ opt_run.py mode optim custom --intervall a b <--subint --error --delta --lamb> path </p>
+
+<p>example run:<br>
 
 $ opt_run.py single max custom --interval -30 30 /Example/path > something.log</p>
 
