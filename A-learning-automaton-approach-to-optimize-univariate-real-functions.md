@@ -31,7 +31,7 @@ $ pip install . </p>
 <p>Parameter, Flags and what they do:<br>
 
 Mode: single or multiple (function depends on 1 or multiple parameters) [single, multi]<br>
-Optim boolean: searching minimum or maximum respectively [min, max]<br>
+Optim boolean: searching minimum, maximum or both respectively [min, max, minmax]<br>
 Function: [custom] (right now only the function in opt.utils.utils_script.function.py possible)<br>
 Interval:   function on interval a to b [intervall a b; --i a b]<br>
 Number of subintervals r: [--subint r; --si r] (default: 5)<br>
